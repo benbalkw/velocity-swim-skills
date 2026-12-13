@@ -3,6 +3,26 @@
 Zone-organized set patterns for workout design. These are structural starting points —
 adjust distances, rep counts, and sendoffs to fit session volume and phase.
 
+Resolve bracketed placeholders before output. Print-only cues and drill
+names stay bracketed within sets. Follow SKILL.md §5 for circuits and timing.
+
+### Commit writing examples
+
+Choose efforts within the requested profile. The first example assumes an
+introductory swim followed by graded work. The second shows two ways to
+prescribe a distribution without relying on automatic progression estimates.
+
+```
+[Warm Up]
+      300 free warmup
+      4 x 50 @ 1:00 drill [Fist Drill] easy
+      4 x 50 @ 0:55 build easy to moderate
+
+[Main Set]
+      6 x 100 @ 1:30 odds moderate evens strong
+      4 x 100 @ 1:30 50 moderate / 50 strong
+```
+
 Read `energy-zones.md` for full zone design rationale and work:rest principles.
 
 ---
@@ -40,8 +60,8 @@ Stroke count and underwater distance are the primary monitoring tools.
 
 ### Warm-Up — standard drill activation
 ```
-[400–600] as [100 free / 100 kick / 100 back / 100 choice or similar]
-[easy, long stroke, wake the body up]
+[400–600] warmup as [100 free / 100 kick / 100 back / 100 choice or similar]
+[long stroke, wake the body up]
 [n] x [50 or 75] @ [sendoff] as 25 drill [Drill Name] / [remaining] swim
 ```
 
@@ -96,8 +116,7 @@ Even splits across reps are mandatory — descending (going faster) means the pa
 
 ### Descending / build set
 ```
-[n] x [100–200] @ [sendoff] — descend 1–[n]
-[effort 1 easy → effort [n] strong]
+[n] x [100–200] @ [sendoff] — descend 1–[n] easy to strong
 ```
 
 ---
@@ -134,12 +153,15 @@ significantly slower than the first 25, rest is too short or pace is too fast.
 [same target pace throughout — rest decreases, pace holds]
 ```
 
-### Threshold block in circuit
+### Threshold block with rest between rounds
+Write out the rounds when rest applies only between them. For two rounds:
+
 ```
-[n]x
-      [n] x 100 @ [sendoff] strong
-      [200–400] moderate
-      [30 sec rest between rounds]
+[n] x 100 @ [sendoff] strong
+[200–400] moderate
+30 sec rest
+[n] x 100 @ [sendoff] strong
+[200–400] moderate
 ```
 
 ---
@@ -160,7 +182,7 @@ Total work distance is capped — quality drives the adaptation, not volume.
 ### Short burst — speed accumulation
 ```
 [n] x 25 sprint, [1:30–2:00] rest
-[all out off the wall — race mechanics from the first stroke]
+[race mechanics from the first stroke]
 ```
 
 ### Race-turn combination
@@ -230,13 +252,13 @@ every main set rep swum as fast as technique allows.
 ### Classic Salo burst set
 ```
 [n] x 25 — full sprint, [1:30–2:00] rest
-[all out, maximum distance per stroke off the wall]
+[maximum distance per stroke off the wall]
 ```
 
 ### Salo wave set
 ```
 [n] x (25 sprint + 200 easy)
-[sprint is all out; easy is genuinely easy — not moderate]
+[maintain mechanics through the finish]
 ```
 
 ### Salo 50s
