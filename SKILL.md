@@ -136,7 +136,7 @@ Example:
   - `[effort: beginning=moderate; end=strong]`, or
     `[effort: beginning=moderate; middle=strong; end=moderate]` — effort progression
     within this section at its beginning, optional midpoint and end. Values are the
-    existing six intensity descriptors. These points are coaching intent, not individual
+    six editor effort levels (easy through all out). These points are coaching intent, not individual
     repeats or a demand for uninterrupted effort. Include appropriate recovery, easy
     repeats and rest within sets. A high plateau describes work-bout effort; it never
     means swimming the whole section at sprint intensity. Preserve the high-intensity
@@ -212,18 +212,26 @@ Time-block sections contribute no metres to the volume audit.
 
 ### 2.3 Intensity mapping
 
-Use these words only in output — never use zone codes (A-I, R-III, etc.):
+Use Velocity’s seven full intensity descriptors for Commit season-plan tracking.
+Abbreviations are for reference only. Never output zone codes.
 
-| Descriptor | Zone           | Commit scale |
-|------------|----------------|--------------|
-| easy       | A-I            | 3            |
-| moderate   | A-II           | 5            |
-| strong     | A-II upper / R-III | 7        |
-| fast       | R-III / S-IV   | 9            |
-| sprint     | S-IV           | 11           |
-| all out    | S-V            | 12           |
+| Descriptor | Commit abbreviation | Commit scale | Internal zone |
+|---|---|---|---|
+| warmup | WU | 1 | — |
+| easy | ez | 3 | A-I |
+| moderate | mod | 5 | A-II |
+| strong | strong | 7 | A-II upper / R-III |
+| fast | fast | 9 | R-III / S-IV |
+| sprint | spr | 11 | S-IV |
+| all out | allout | 12 | S-V |
 
-The `Intensity range` field defines the session floor and ceiling. Arc across that range —
+Use `warmup` only for introductory swimming intended as warmup effort. It is a
+separate tracking label outside the six editor levels. When an easy opening allows
+gentle preparation, label that portion warmup. Keep explicitly prescribed easy
+work easy. Never replace a higher opening effort or label the entire section
+automatically. The heading alone assigns no intensity.
+
+The `Intensity range` field defines the floor and ceiling for graded efforts. Arc across that range —
 do not sit at the ceiling throughout.
 
 When optional section effort profiles (2.1) are present, they explicitly define progression
@@ -444,14 +452,18 @@ conversation asking for a change (e.g. "main set's too long, cut 300").
 
 ## 5. Commit Formatting Rules
 
-Non-negotiable. Applies to Part 1 and Part 3.
+Apply these Velocity writing conventions to Parts 1 and 3. Commit accepts more
+formats than SetForge can verify. Use the forms below for consistent checking.
 
 ### 5.1 Spacing and syntax
 - Spaces around `x`: `4 x 100` — never `4x100`
 - Sendoffs: `@ 1:25`, `@ 0:50` — leading zero always for sub-minute times
 - `@` strictly for sendoffs only — never for rest
 - Rest written inline or on its own line: `30 sec rest` or `2:00 rest`
-- Intensity words only: `easy` `moderate` `strong` `fast` `sprint` `all out`
+- Use the full descriptors in §2.3 outside brackets. Keep sprint and all out distinct.
+- Pair build, descend, negative split and race pace with the intended effort.
+  When exact intensity allocation matters, write explicit rep ranges or distance
+  splits. Do not assume Commit distributes a progression evenly across levels.
 
 ### 5.2 Set formatting
 - Numbered groupings: `12 x 50 1-4 kick @ 1:00, 5-8 drill [Fist Drill] @ 1:00, 9-12 free @ 0:50`
@@ -461,6 +473,11 @@ Non-negotiable. Applies to Part 1 and Part 3.
 - Rest lines: `2:00 rest` on its own line
 
 ### 5.3 Bracket rules
+
+Brackets exclude text from tracking. Keep stroke, type, equipment, intensity,
+rep ranges, odds/evens, splits, rest and repeat counts outside. Commit reads
+deeper-indented instructions as part of the set. Prefer inline prescriptions.
+Protect print-only cues, especially incidental numbers or tracked words.
 
 **Coaching notes** — own line, 6-space indent:
 
@@ -482,7 +499,9 @@ in a description but must not change set classification:
             100 kick
             200 pull
 
-**Nested circuits do not work** — write as explicit separate sets instead.
+Commit supports nested circuits and round variations. SetForge checks only
+simple repeats. Expand nested or varying rounds into separate sets and count
+each written round once. Never multiply expanded rounds again.
 Sendoffs go on individual lines inside the circuit, not on the header line.
 
 ### 5.5 Section headings and indentation
@@ -500,6 +519,9 @@ Sendoffs go on individual lines inside the circuit, not on the header line.
   requested and generated section totals. Existing prompts without targets retain the
   existing heading guidance above.
 
+The exact spacing and bracketed headings are SetForge conventions. Indent
+circuit bodies six additional spaces for each level.
+
 ### 5.6 Workout header
 
 First line of Part 1 and Part 3:
@@ -514,6 +536,16 @@ Example with `Phase week: 3`: `[SPP Week 3 — Freestyle catch mechanics / aerob
 Example without `Phase week`: `[SPP — Freestyle catch mechanics / aerobic development]`
 Use zone names (`aerobic base`, `aerobic development`, `race pace`, `speed endurance`),
 not zone codes.
+
+### 5.7 Commit subgroup syntax (reference only)
+
+Keep generated workouts single-path until SetForge can verify each subgroup.
+Workout-level tags identify participating subgroups. In the text, untagged work is shared.
+Indent exclusive work under its configured #tag. Multiple tags can share a
+block. Return to an untagged block to regroup. For different send-offs use
+`8 x 100 @ 1:20 #A 1:25 #B 1:30 #C` with real subgroup names. Slash-separated
+intervals rotate by rep. Check distance, time and intensity per path and compare
+arrival times before shared work.
 
 ---
 
@@ -581,7 +613,7 @@ new optional fields, all previous flag semantics remain unchanged.
 - [ ] Final volume within ±100m of `Total volume` (with `Salo-inspired`: at or under, shortfall stated; after an adjustment, per 3.8)
 - [ ] Estimated session time does not exceed the `Total time` hard cap
 - [ ] Main set mixes primary stroke with freestyle and/or choice
-- [ ] Intensity stays within specified range
+- [ ] Graded efforts respect the requested range. All prescribed intensities use §2.3 full words outside brackets.
 - [ ] All active design flags applied
 - [ ] Time-block sections rendered as placeholders only
 - [ ] If RECENT SESSIONS is present: main set does not repeat a recent main set; feedback applied
