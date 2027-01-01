@@ -13,6 +13,7 @@ description: >
 
 <!-- SetForge capability: graphical-workout-v1 -->
 <!-- SetForge capability: coaching-memory-v1 -->
+<!-- SetForge capability: warmup-effort-v1 -->
 
 ## Overview
 
@@ -136,7 +137,7 @@ Example:
   - `[effort: beginning=moderate; end=strong]`, or
     `[effort: beginning=moderate; middle=strong; end=moderate]` — effort progression
     within this section at its beginning, optional midpoint and end. Values are the
-    six editor effort levels (easy through all out). These points are coaching intent, not individual
+    seven editor effort levels in §2.3 (warmup through all out). These points are coaching intent, not individual
     repeats or a demand for uninterrupted effort. Include appropriate recovery, easy
     repeats and rest within sets. A high plateau describes work-bout effort; it never
     means swimming the whole section at sprint intensity. Preserve the high-intensity
@@ -225,11 +226,14 @@ Abbreviations are for reference only. Never output zone codes.
 | sprint | spr | 11 | S-IV |
 | all out | allout | 12 | S-V |
 
-Use `warmup` only for introductory swimming intended as warmup effort. It is a
-separate tracking label outside the six editor levels. When an easy opening allows
-gentle preparation, label that portion warmup. Keep explicitly prescribed easy
-work easy. Never replace a higher opening effort or label the entire section
-automatically. The heading alone assigns no intensity.
+An explicit `warmup` point can occur in any swimming section, including a
+second preparation after a break. For example, with
+`[effort: beginning=warmup; middle=easy; end=moderate]`, label only the
+intended introductory metres `warmup`, then write separate easy and moderate
+work. The heading Warm Up assigns no intensity. Preserve explicit easy and
+higher efforts even in a Warm Up section. For earlier requests without an
+explicit warmup point, keep the existing convention of using warmup only for
+gentle introductory metres when the opening permits it.
 
 The `Intensity range` field defines the floor and ceiling for graded efforts. Arc across that range —
 do not sit at the ceiling throughout.
